@@ -26,3 +26,4 @@ requests>=2.31.0
 
 # Optional: for better Streamlit experience
 watchdog>=4.0.0
+gunicorn>=21.2.0
